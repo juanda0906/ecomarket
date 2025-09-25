@@ -1,0 +1,101 @@
+[{
+  "_id": {
+    "$oid": "68d5a012eb0ad32da40e70c8"
+  },
+  "id": 1,
+  "category": "frutas",
+  "name": "manzana",
+  "price": 750,
+  "suppliers": {
+    "name": "Proveedor A",
+    "phone": {
+      "$numberLong": "3169928948"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5a085eb0ad32da40e70ca"
+  },
+  "id": 2,
+  "name": "Arroz",
+  "price": 2300,
+  "suppliers": {
+    "name": "Proveedor B",
+    "phone": {
+      "$numberLong": "3108493993"
+    },
+    "email": "provedorb@gmail.com"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5a20aeb0ad32da40e70cc"
+  },
+  "id": 3,
+  "name": "leche",
+  "price": 6000,
+  "suppliers": {
+    "name": "Proveedor C",
+    "phone": {
+      "$numberLong": "3149920309"
+    },
+    "email": "provedorC@gmail.com",
+    "ubicacion": "Cr 9 #4-7"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5b2beeb0ad32da40e70ce"
+  },
+  "id": 4,
+  "name": "azucar morena",
+  "price": 4300,
+  "suppliers": {
+    "name": "Proveedor D",
+    "phone": "444-444-4444",
+    "pais": "México"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5b350eb0ad32da40e70d0"
+  },
+  "id": 5,
+  "name": "espaguetes",
+  "price": 3000,
+  "suppliers": {
+    "name": "Proveedor E",
+    "phone": "888-888-8888",
+    "idiomas_soportados": [
+      "Español",
+      "Inglés"
+    ]
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5b4e8eb0ad32da40e70d2"
+  },
+  "id": 6,
+  "name": "chocolate",
+  "price": 5500,
+  "suppliers": {
+    "name": "Proveedor F",
+    "phone": "101-010-1010",
+    "tipo_empresa": "Distribuidor mayorista"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d5b60aeb0ad32da40e70d4"
+  },
+  "id": 7,
+  "name": "shampu",
+  "price": 20000,
+  "suppliers": {
+    "name": "Proveedor G",
+    "phone": "202-202-2020",
+    "metodo_pago_preferido": "Transferencia bancaria"
+  }
+}]

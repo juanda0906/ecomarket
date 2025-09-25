@@ -1,0 +1,68 @@
+[
+{
+    "id":1,
+    "cliente":{
+        "name":"juan perez",
+        "phone":310668999
+    },
+    "date":"12/05/2025",
+    "products":[
+        {
+    "name": "manzana",
+    "amount":3,
+    "price_unit": 750
+        }
+    ],
+    
+    "total":2250
+},
+{
+    "id":2,
+    "cliente":{
+        "name":"sebatian londoño",
+        "phone":3106689555
+    },
+    "date":"11/05/2025",
+    "products":[
+        {
+    "name": "Arroz",
+    "amount":2,
+    "price_unit": 2300
+        },
+        {
+    "name": "leche",
+    "amount":1,
+    "price_unit": 6000
+
+        }
+    ],
+    
+    "total":10600
+
+},
+{
+    "id":3,
+    "cliente":{
+        "name":"juan velasco",
+        "phone":3106689555
+    },
+    "date":"11/05/2025",
+    "products":[
+        {
+    "name": "azucar morena",
+    "amount":2,
+    "price_unit": 4300
+        },
+        {
+    "name": "espaguetes",
+    "amount":1,
+    "price_unit": 3000
+
+        }
+    ],
+    
+    "total":7300
+
+}
+
+]
